@@ -3,20 +3,20 @@ import type { Todo } from './types';
 import './App.css';
 
 function App() {
-  // Initialize state from localStorage if it exists
+  
   const [todos, setTodos] = useState<Todo[]>(() => {
     const saved = localStorage.getItem("my_todos");
     return saved ? JSON.parse(saved) : [];
   });
   const [input, setInput] = useState('');
 
-  // Sync to localStorage whenever 'todos' changes
+
   useEffect(() => {
     localStorage.setItem("my_todos", JSON.stringify(todos));
   }, [todos]);
 
   const addTodo = (e: React.FormEvent) => {
-    e.preventDefault(); // Prevents page reload on submit
+    e.preventDefault(); 
     if (!input.trim()) return;
     
     const newTodo: Todo = {
@@ -24,7 +24,7 @@ function App() {
       text: input,
       isCompleted: false,
     };
-    setTodos([newTodo, ...todos]); // Newest tasks at the top
+    setTodos([newTodo, ...todos]); 
     setInput('');
   };
 
