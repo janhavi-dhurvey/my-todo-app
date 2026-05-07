@@ -1,0 +1,142 @@
+:root {
+  --bg-gradient: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  --accent-soft: #d1d9ff; /* Pastel Purple/Blue */
+  --btn-add: #b2f2bb;    /* Pastel Mint */
+  --btn-delete: #ffc9c9; /* Pastel Coral */
+  --text-dark: #2d3436;
+  --glass: rgba(255, 255, 255, 0.7);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: var(--bg-gradient);
+  font-family: 'Inter', -apple-system, sans-serif;
+}
+
+.app-container {
+  background: var(--glass);
+  backdrop-filter: blur(10px);
+  padding: 2.5rem;
+  border-radius: 30px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.05);
+  width: 100%;
+  max-width: 420px;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+h1 {
+  margin: 0;
+  color: var(--text-dark);
+  font-size: 2rem;
+  font-weight: 800;
+}
+
+.stats {
+  color: #636e72;
+  font-size: 0.9rem;
+  margin-top: 5px;
+  margin-bottom: 25px;
+}
+
+.input-group {
+  display: flex;
+  gap: 12px; /* Spaces out the input and button */
+  margin-bottom: 25px;
+}
+
+input {
+  flex: 1;
+  padding: 14px 18px;
+  border-radius: 14px;
+  border: 2px solid transparent;
+  background: white;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  border-color: var(--accent-soft);
+}
+
+.add-btn {
+  background: var(--btn-add);
+  color: #2b5e34;
+  border: none;
+  padding: 0 20px;
+  border-radius: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.add-btn:hover {
+  transform: translateY(-2px);
+}
+
+.todo-list {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 12px 16px;
+  border-radius: 16px;
+  margin-bottom: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+  transition: transform 0.2s;
+}
+
+li:hover {
+  transform: scale(1.02);
+}
+
+.todo-content {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.checkbox {
+  width: 22px;
+  height: 22px;
+  border: 2px solid var(--accent-soft);
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #576574;
+  font-weight: bold;
+}
+
+.completed span {
+  text-decoration: line-through;
+  opacity: 0.4;
+}
+
+.delete-btn {
+  background: var(--btn-delete);
+  color: #8a3333;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.empty-state {
+  margin-top: 40px;
+  opacity: 0.5;
+  font-style: italic;
+}

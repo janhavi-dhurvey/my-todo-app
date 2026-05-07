@@ -1,0 +1,19 @@
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center; /* This centers horizontally and vertically */
+  justify-content: center;
+  align-items: center;
+  min-width: 320px;
+  min-height: 100vh; /* This ensures the body takes up the full screen height */
+}
+
+#root {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
